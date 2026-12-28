@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>TrailerSys · Gestión inteligente de flota y transporte</title>
+  <link rel="stylesheet" href="css/estilos.css">
 </head>
 
 <body>
@@ -19,7 +20,7 @@
   </header>
 
   <!-- ===== MENÚ DE NAVEGACIÓN ===== -->
-  <nav aria-label="Menú principal">
+  <nav>
     <p><strong>Operación</strong></p>
     <ul>
       <li><a href="#dashboard">Dashboard</a></li>
@@ -63,8 +64,6 @@
     </ul>
   </nav>
 
-  <hr>
-
   <!-- ===== CONTENIDO PRINCIPAL ===== -->
   <main>
 
@@ -80,15 +79,13 @@
       </ul>
     </section>
 
-    <hr>
-
     <!-- Módulos del sistema presentados como fichas (article), agrupados por área -->
-    <section>
+    <section id="modulos">
       <h2>Módulos del sistema</h2>
       <p>TrailerSys tiene 16 módulos organizados en 5 áreas.</p>
 
       <!-- Área: Operación -->
-      <section>
+      <section class="area">
         <h3>Operación</h3>
         <p>Lo que pasa día a día con las cargas y los viajes.</p>
 
@@ -110,7 +107,7 @@
       </section>
 
       <!-- Área: Flota -->
-      <section>
+      <section class="area">
         <h3>Flota</h3>
         <p>Los camiones y las personas que los manejan.</p>
 
@@ -132,7 +129,7 @@
       </section>
 
       <!-- Área: Gestión -->
-      <section>
+      <section class="area">
         <h3>Gestión</h3>
         <p>La parte administrativa de la empresa.</p>
 
@@ -169,7 +166,7 @@
       </section>
 
       <!-- Área: Autoservicio -->
-      <section>
+      <section class="area">
         <h3>Autoservicio</h3>
         <p>Lo que el cliente puede hacer por su cuenta.</p>
 
@@ -191,7 +188,7 @@
       </section>
 
       <!-- Área: Cuenta -->
-      <section>
+      <section class="area">
         <h3>Cuenta</h3>
         <p>Opciones del usuario.</p>
 
@@ -203,8 +200,6 @@
       </section>
 
     </section>
-
-    <hr>
 
     <!-- Formulario de solicitud de transporte (Fase 1: 5 o más tipos de campo con validación nativa) -->
     <section id="solicitud">
@@ -304,8 +299,6 @@
     </section>
 
   </main>
-
-  <hr>
 
   <!-- ===== PIE DE PÁGINA ===== -->
   <footer>
