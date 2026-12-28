@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrailerSys · Gestión inteligente de flota y transporte</title>
+</head>
+
+<body>
+
+  <!-- ===== ENCABEZADO ===== -->
+  <header>
+    <h1>TrailerSys</h1>
+    <p><strong>Gestión inteligente de flota y transporte</strong></p>
+    <p>
+      Centraliza vehículos, conductores, clientes, cargas, viajes,
+      seguimiento y mantenimientos en una sola plataforma.
+    </p>
+  </header>
+
+  <!-- ===== MENÚ DE NAVEGACIÓN ===== -->
+  <nav aria-label="Menú principal">
+    <p><strong>Operación</strong></p>
+    <ul>
+      <li><a href="#dashboard">Dashboard</a></li>
+      <li><a href="#cargas">Cargas</a></li>
+      <li><a href="#viajes">Viajes</a></li>
+      <li><a href="#seguimiento">Seguimiento</a></li>
+    </ul>
+
+    <p><strong>Flota</strong></p>
+    <ul>
+      <li><a href="#vehiculos">Vehículos</a></li>
+      <li><a href="#conductores">Conductores</a></li>
+      <li><a href="#mantenimientos">Mantenimientos</a></li>
+    </ul>
+
+    <p><strong>Gestión</strong></p>
+    <ul>
+      <li><a href="#clientes">Clientes</a></li>
+      <li><a href="#facturacion">Facturación</a></li>
+      <li><a href="#reportes">Reportes</a></li>
+      <li><a href="#guias">Guías</a></li>
+      <li><a href="#reclamos">Reclamos</a></li>
+      <li><a href="#auditoria">Auditoría</a></li>
+    </ul>
+
+    <p><strong>Autoservicio</strong></p>
+    <ul>
+      <li><a href="#mis-pedidos">Mis pedidos</a></li>
+      <li><a href="#mis-viajes">Mis viajes</a></li>
+      <li><a href="#mis-facturas">Mis facturas</a></li>
+    </ul>
+
+    <p><strong>Cuenta</strong></p>
+    <ul>
+      <li><a href="#configuracion">Configuración</a></li>
+    </ul>
+
+    <p><strong>Servicios</strong></p>
+    <ul>
+      <li><a href="#solicitud">Solicitar transporte</a></li>
+    </ul>
+  </nav>
+
+  <hr>
+
+  <!-- ===== CONTENIDO PRINCIPAL ===== -->
+  <main>
+
+    <!-- Bienvenida -->
+    <section id="dashboard">
+      <h2>Dashboard</h2>
+      <p>Bienvenido a <strong>TrailerSys</strong>. Selecciona un módulo para comenzar.</p>
+      <ul>
+        <li>Control de flota</li>
+        <li>Seguimiento de viajes</li>
+        <li>Mantenimientos</li>
+        <li>Facturación y reportes</li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <!-- Módulos del sistema presentados como fichas (article), agrupados por área -->
+    <section>
+      <h2>Módulos del sistema</h2>
+      <p>TrailerSys tiene 16 módulos organizados en 5 áreas.</p>
+
+      <!-- Área: Operación -->
+      <section>
+        <h3>Operación</h3>
+        <p>Lo que pasa día a día con las cargas y los viajes.</p>
+
+        <article id="cargas">
+          <h4>Cargas</h4>
+          <p>Registra las cargas y los pedidos de transporte.</p>
+        </article>
+
+        <article id="viajes">
+          <h4>Viajes</h4>
+          <p>Programa viajes con vehículo, conductor, carga y ruta.</p>
+        </article>
+
+        <article id="seguimiento">
+          <h4>Seguimiento</h4>
+          <p>Muestra en el mapa dónde va cada viaje.</p>
+        </article>
+
+      </section>
+
+      <!-- Área: Flota -->
+      <section>
+        <h3>Flota</h3>
+        <p>Los camiones y las personas que los manejan.</p>
+
+        <article id="vehiculos">
+          <h4>Vehículos</h4>
+          <p>Administra los camiones y su estado.</p>
+        </article>
+
+        <article id="conductores">
+          <h4>Conductores</h4>
+          <p>Gestiona datos, licencias y disponibilidad.</p>
+        </article>
+
+        <article id="mantenimientos">
+          <h4>Mantenimientos</h4>
+          <p>Agenda servicios preventivos y correctivos.</p>
+        </article>
+
+      </section>
+
+      <!-- Área: Gestión -->
+      <section>
+        <h3>Gestión</h3>
+        <p>La parte administrativa de la empresa.</p>
+
+        <article id="clientes">
+          <h4>Clientes</h4>
+          <p>Registra las empresas que contratan el servicio.</p>
+        </article>
+
+        <article id="facturacion">
+          <h4>Facturación</h4>
+          <p>Emite facturas de los viajes y registra cobros.</p>
+        </article>
+
+        <article id="reportes">
+          <h4>Reportes</h4>
+          <p>Estadísticas de viajes, kilómetros y costos.</p>
+        </article>
+
+        <article id="guias">
+          <h4>Guías</h4>
+          <p>Genera las guías de remisión de cada envío.</p>
+        </article>
+
+        <article id="reclamos">
+          <h4>Reclamos</h4>
+          <p>Atiende reclamos y novedades de los clientes.</p>
+        </article>
+
+        <article id="auditoria">
+          <h4>Auditoría</h4>
+          <p>Historial de cambios realizados en el sistema.</p>
+        </article>
+
+      </section>
+
+      <!-- Área: Autoservicio -->
+      <section>
+        <h3>Autoservicio</h3>
+        <p>Lo que el cliente puede hacer por su cuenta.</p>
+
+        <article id="mis-pedidos">
+          <h4>Mis pedidos</h4>
+          <p>El cliente solicita y revisa sus pedidos.</p>
+        </article>
+
+        <article id="mis-viajes">
+          <h4>Mis viajes</h4>
+          <p>El cliente sigue los viajes de sus envíos.</p>
+        </article>
+
+        <article id="mis-facturas">
+          <h4>Mis facturas</h4>
+          <p>El cliente consulta sus facturas.</p>
+        </article>
+
+      </section>
+
+      <!-- Área: Cuenta -->
+      <section>
+        <h3>Cuenta</h3>
+        <p>Opciones del usuario.</p>
+
+        <article id="configuracion">
+          <h4>Configuración</h4>
+          <p>Ajusta tu perfil y tu contraseña.</p>
+        </article>
+
+      </section>
+
+    </section>
+
+    <hr>
+
+    <!-- Formulario de solicitud de transporte (Fase 1: 5 o más tipos de campo con validación nativa) -->
+    <section id="solicitud">
+      <h2>Solicitud de transporte de carga</h2>
+      <p>Completa el formulario y te contactaremos para confirmar el viaje. Los campos marcados con * son obligatorios.</p>
+
+      <form action="#" method="post">
+
+        <fieldset>
+          <legend>Datos de la empresa</legend>
+
+          <p>
+            <label for="empresa">Nombre de la empresa *</label><br>
+            <input type="text" id="empresa" name="empresa" required minlength="3" maxlength="80" autocomplete="organization">
+          </p>
+
+          <p>
+            <label for="ruc">RUC * (13 dígitos)</label><br>
+            <input type="text" id="ruc" name="ruc" required pattern="[0-9]{13}" placeholder="0912345678001" title="El RUC debe tener 13 números">
+          </p>
+
+          <p>
+            <label for="correo">Correo electrónico *</label><br>
+            <input type="email" id="correo" name="correo" required autocomplete="email" placeholder="empresa@correo.com">
+          </p>
+
+          <p>
+            <label for="telefono">Teléfono celular * (10 dígitos, empieza con 09)</label><br>
+            <input type="tel" id="telefono" name="telefono" required pattern="09[0-9]{8}" autocomplete="tel" placeholder="0991234567" title="Debe empezar con 09 y tener 10 números">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Datos de la carga</legend>
+
+          <p>
+            <label for="tipo-carga">Tipo de carga *</label><br>
+            <select id="tipo-carga" name="tipo-carga" required>
+              <option value="">Selecciona una opción</option>
+              <option value="general">Carga general</option>
+              <option value="refrigerada">Refrigerada</option>
+              <option value="granel">A granel</option>
+              <option value="peligrosa">Peligrosa</option>
+              <option value="contenedor">Contenedor</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="peso">Peso en toneladas * (de 1 a 40)</label><br>
+            <input type="number" id="peso" name="peso" required min="1" max="40" step="0.5">
+          </p>
+
+          <p>
+            <label for="origen">Ciudad de origen *</label><br>
+            <input type="text" id="origen" name="origen" required minlength="3" maxlength="50">
+          </p>
+
+          <p>
+            <label for="destino">Ciudad de destino *</label><br>
+            <input type="text" id="destino" name="destino" required minlength="3" maxlength="50">
+          </p>
+
+          <p>
+            <label for="fecha">Fecha de envío *</label><br>
+            <input type="date" id="fecha" name="fecha" required min="2026-12-28" max="2027-12-31">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Prioridad del envío *</legend>
+          <p>
+            <input type="radio" id="prioridad-normal" name="prioridad" value="normal" required>
+            <label for="prioridad-normal">Normal</label>
+          </p>
+          <p>
+            <input type="radio" id="prioridad-urgente" name="prioridad" value="urgente">
+            <label for="prioridad-urgente">Urgente</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="observaciones">Observaciones</label><br>
+          <textarea id="observaciones" name="observaciones" rows="4" cols="40" maxlength="300"></textarea>
+        </p>
+
+        <p>
+          <input type="checkbox" id="terminos" name="terminos" required>
+          <label for="terminos">Acepto que TrailerSys use estos datos para cotizar el servicio *</label>
+        </p>
+
+        <p>
+          <button type="submit">Enviar solicitud</button>
+          <button type="reset">Limpiar</button>
+        </p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <hr>
+
+  <!-- ===== PIE DE PÁGINA ===== -->
+  <footer>
+    <p>Conexión segura · el rol se asigna según el usuario autenticado.</p>
+    <p>&copy; 2026 TrailerSys</p>
+  </footer>
+
+</body>
+</html>
