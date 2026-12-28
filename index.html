@@ -60,6 +60,7 @@
 
     <p><strong>Servicios</strong></p>
     <ul>
+      <li><a href="#conductores-api">Conductores disponibles</a></li>
       <li><a href="#solicitud">Solicitar transporte</a></li>
     </ul>
   </nav>
@@ -202,6 +203,18 @@
     </section>
 
     <!-- Formulario de solicitud de transporte (Fase 1: 5 o más tipos de campo con validación nativa) -->
+    <!-- Fase 3: datos traídos de la API pública JSONPlaceholder -->
+    <section id="conductores-api">
+      <h2>Conductores disponibles</h2>
+      <p>Consulta los conductores registrados en el sistema.</p>
+      <p>
+        <button type="button" id="btn-conductores">Ver conductores</button>
+      </p>
+      <!-- role="status" avisa al lector de pantalla cuando cambia el mensaje -->
+      <p id="estado-conductores" role="status"></p>
+      <div id="lista-conductores" class="tarjetas"></div>
+    </section>
+
     <section id="solicitud">
       <h2>Solicitud de transporte de carga</h2>
       <p>Completa el formulario y te contactaremos para confirmar el viaje. Los campos marcados con * son obligatorios.</p>
@@ -306,5 +319,6 @@
     <p>&copy; 2026 TrailerSys</p>
   </footer>
 
+  <script src="js/app.js" defer></script>
 </body>
 </html>
