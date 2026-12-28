@@ -24,17 +24,22 @@ y JavaScript ES6+, cumpliendo las pautas de accesibilidad WCAG 2.1 nivel AA.
 | Fase | Tema | Estado |
 |------|------|--------|
 | 1 | HTML5: estructura semántica y formulario con validación nativa | Completada |
-| 2 | CSS3: variables, Grid, Flexbox y diseño mobile-first | Pendiente |
-| 3 | JavaScript: consumo de la API JSONPlaceholder con fetch y async/await | Pendiente |
-| 4 | Auditoría con Lighthouse y WAVE, e informe técnico | Pendiente |
+| 2 | CSS3: variables, Grid, Flexbox y diseño mobile-first | Completada |
+| 3 | JavaScript: consumo de la API JSONPlaceholder con fetch y async/await | Completada |
+| 4 | Auditoría con Lighthouse y WAVE, e informe técnico | Completada |
 
 ## Estructura
 
 ```
-index.html      Página principal
-css/            Hojas de estilo (Fase 2)
-js/             Scripts (Fase 3)
+index.html      Página principal (Fase 1)
+favicon.svg     Ícono de la pestaña (Fase 4)
+css/            Hoja de estilos estilos.css (Fase 2)
+js/             Script app.js que consume la API (Fase 3)
 ```
+
+## Página publicada
+
+https://dzamorab2-cloud.github.io/TrailerSys-Frontend-Grupo9/
 
 ## Cómo ver el proyecto
 
